@@ -1,0 +1,9 @@
+{
+  "version": "knolo-verified-answer-v1",
+  "bundleSha256": "sha256-bdc0fbfc999f8f5b69855d21efe56bb814e1866a70f09aa9371de3dbe6ad9ce8",
+  "pack": {
+    "byteSha256": "00948f68eca8264f8a2d6c2d86e3419dab7e779ce3956a038aa5ced367cbcfca",
+    "stateRoot": "sha256-496b3ec67b5a05e91ad3d130d450c2e9c02049c30434759f71013073d9dd7ad5",
+    "reference": "wuge-xu/mcp-security-hardening@1.0.0"
+  }
+}
